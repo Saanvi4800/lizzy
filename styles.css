@@ -1,0 +1,139 @@
+html{
+    scroll-behavior: smooth;
+    cursor: url(./assets/cursor.svg), auto;
+}
+
+body{
+    font-family: "Fahkwang", sans-serif;
+    background-color: rgb(248, 247, 207);
+    text-align: center;
+}
+
+img{
+    margin-top: 20px;
+    width:200px;
+    height: 200px;
+    border-radius:5px;
+}
+
+.tilt-card{
+    width:330px;
+    height:300px;
+    perspective: 130px;
+    display: inline-block;
+}
+
+.tilt-image{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+    border-radius:12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+    transform: rotateX(var(--rotate-x, 0deg)) rotateY(var(--rotate-y, 0deg)) scale3d(1,1,1);
+    transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+    will-change: transform;
+}
+
+h1{
+    font-size: 3rem;
+    margin-top: 20px;
+    color: #ff69b4;
+}
+
+h2{
+    font-size: 2rem;
+    color: #ff69b4;
+}
+
+h3{
+    font-size: 1.5rem;
+    color: #ff69b4;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.fahkwang-extralight {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.fahkwang-light {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.fahkwang-regular {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.fahkwang-medium {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.fahkwang-semibold {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.fahkwang-bold {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.fahkwang-extralight-italic {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.fahkwang-light-italic {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.fahkwang-regular-italic {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.fahkwang-medium-italic {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.fahkwang-semibold-italic {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.fahkwang-bold-italic {
+  font-family: "Fahkwang", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
